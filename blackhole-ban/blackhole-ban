@@ -19,7 +19,7 @@ VERSION = "2.1.0"
 STATE_DIR = "/var/lib/blackhole-ban"
 DB_FILE = STATE_DIR + "/state.sqlite3"
 LOCK_FILE = STATE_DIR + "/operation.lock"
-CONFIG = "/etc/blackhole-ban.conf"
+CONFIG = "/etc/fail2ban/blackhole-ban.conf"
 PROPLIST = ".id,dst-address,comment,blackhole,dynamic,static,routing-table"
 
 def settings():
